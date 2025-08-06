@@ -1,0 +1,80 @@
+/* Fuente y fondo general */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #fffaf0;
+    margin: 0;
+    padding: 0;
+    color: #3b2f2f;
+}
+
+/* Encabezado */
+header {
+    background-color: #ff8bb9;
+    color: #fefefe;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff5dbe;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3em;
+}
+
+header p {
+    margin: 10px 0 0;
+    font-style: italic;
+}
+
+/* Menú de navegación */
+nav {
+    background-color: #97a3ff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #fffaf0;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: #c04afb;
+    transform: scale(1.05);
+    border-radius: 4px;
+}
+
+/* Sección principal */
+main {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 2em;
+    color: #6984ff;
+    margin-bottom: 10px;
+}
+
+main p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
